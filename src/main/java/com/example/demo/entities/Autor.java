@@ -29,4 +29,32 @@ public class Autor {
         this. dataNascimento = dataNascimento;
         this. biografia = biografia;
     }
+
+    public Long getId(){
+        return id;
+    }
+    public void setId(){
+        this.id = id;
+    }
+
+    public String getNome(){
+        return nome;
+    }
+    public void setNome(){
+        this.nome = nome;
+    }
+
+    public String getNacionalidade(){
+        return nacionalidade;
+    }
+    public void setDataNascimento(){
+        this.dataNascimento = dataNascimento;
+    }
+
+    public String getBiografia(){
+        return biografia;
+    }
+    public void setBiografia(){
+        this. biografia = biografia;
+    }
 }

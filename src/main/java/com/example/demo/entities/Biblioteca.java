@@ -26,4 +26,46 @@ public class Biblioteca {
       this.listadelivros = listadelivros;
       this.funcionarios = funcionarios;
    }
+
+   public Long getId(){
+      return id;
+   }
+   public void setId(Long id){
+      this.id = id;
+   }
+
+   public String getEndereco(){
+      return endereco;
+   }
+   public void setEndereco(String Endereco){
+      this.endereco = endereco;
+   }
+
+   public String getTelefone(){
+      return telefone;
+   }
+   public void setTelefone(String Telefone){
+      this.telefone = telefone;
+   }
+
+   public String getListadelivros(){
+      return listadelivros;
+   }
+   public void setListadelivros(String listadelivros){
+      this.listadelivros = listadelivros;
+   }
+
+   public String getFuncionarios(){
+      return funcionarios;
+   }
+   public void setFuncionarios(String funcionarios){
+      this.funcionarios = funcionarios;
+   }
+
+   public String getListadeusuarios(){
+      return listadeusuarios;
+   }
+   public void setListadeusuarios(String listadeusuarios){
+      this. listadeusuarios = listadeusuarios;
+   }
 }

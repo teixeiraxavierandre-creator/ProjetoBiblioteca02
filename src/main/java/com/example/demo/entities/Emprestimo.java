@@ -31,4 +31,60 @@ public class Emprestimo {
         this. livro = livro;
         this. usuario = usuario;
     }
+
+    public Long getId() {
+        return id;
+    }
+
+    public void setId(Long id) {
+        this.id = id;
+    }
+
+    public Instant getDataemprestimo() {
+        return dataemprestimo;
+    }
+
+    public void setDataemprestimo(Instant dataemprestimo) {
+        this.dataemprestimo = dataemprestimo;
+    }
+
+    public Instant getDatadevolucaoprevista() {
+        return datadevolucaoprevista;
+    }
+
+    public void setDatadevolucaoprevista(Instant datadevolucaoprevista) {
+        this.datadevolucaoprevista = datadevolucaoprevista;
+    }
+
+    public Instant getDatadevolucaoreal() {
+        return datadevolucaoreal;
+    }
+
+    public void setDatadevolucaoreal(Instant datadevolucaoreal) {
+        this.datadevolucaoreal = datadevolucaoreal;
+    }
+
+    public String getStatus() {
+        return status;
+    }
+
+    public void setStatus(String status) {
+        this.status = status;
+    }
+
+    public String getLivro() {
+        return livro;
+    }
+
+    public void setLivro(String livro) {
+        this.livro = livro;
+    }
+
+    public String getUsuario() {
+        return usuario;
+    }
+
+    public void setUsuario(String usuario) {
+        this.usuario = usuario;
+    }
 }

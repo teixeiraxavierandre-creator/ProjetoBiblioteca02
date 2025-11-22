@@ -42,4 +42,99 @@ public class Livro {
         this. exemplaresdisponiveis = exemplaresdisponiveis;
     }
 
+    public Long getId() {
+        return id;
+    }
+
+    public void setId(Long id) {
+        this.id = id;
+    }
+
+    public String getTitulo() {
+        return titulo;
+    }
+
+    public void setTitulo(String titulo) {
+        this.titulo = titulo;
+    }
+
+    public String getDescricao() {
+        return descricao;
+    }
+
+    public void setDescricao(String descricao) {
+        this.descricao = descricao;
+    }
+
+    public Double getPreco() {
+        return preco;
+    }
+
+    public void setPreco(Double preco) {
+        this.preco = preco;
+    }
+
+    public Instant getDataPublicacao() {
+        return dataPublicacao;
+    }
+
+    public void setDataPublicacao(Instant dataPublicacao) {
+        this.dataPublicacao = dataPublicacao;
+    }
+
+    public String getAutor() {
+        return autor;
+    }
+
+    public void setAutor(String autor) {
+        this.autor = autor;
+    }
+
+    public String getEditora() {
+        return editora;
+    }
+
+    public void setEditora(String editora) {
+        this.editora = editora;
+    }
+
+    public Instant getAnopublicacao() {
+        return anopublicacao;
+    }
+
+    public void setAnopublicacao(Instant anopublicacao) {
+        this.anopublicacao = anopublicacao;
+    }
+
+    public Long getIsbn() {
+        return isbn;
+    }
+
+    public void setIsbn(Long isbn) {
+        this.isbn = isbn;
+    }
+
+    public String getGenero() {
+        return genero;
+    }
+
+    public void setGenero(String genero) {
+        this.genero = genero;
+    }
+
+    public Long getQuantidadeexemplares() {
+        return quantidadeexemplares;
+    }
+
+    public void setQuantidadeexemplares(Long quantidadeexemplares) {
+        this.quantidadeexemplares = quantidadeexemplares;
+    }
+
+    public Long getExemplaresdisponiveis() {
+        return exemplaresdisponiveis;
+    }
+
+    public void setExemplaresdisponiveis(Long exemplaresdisponiveis) {
+        this.exemplaresdisponiveis = exemplaresdisponiveis;
+    }
 }
